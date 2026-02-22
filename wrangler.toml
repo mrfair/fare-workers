@@ -1,0 +1,15 @@
+name = "fare-sync"
+main = "worker/src/index.ts"
+compatibility_date = "2026-02-22"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "fare_dev"
+database_id = "REPLACE_WITH_REAL_ID_FOR_REMOTE"
+migrations_dir = "worker/migrations"
+
+[vars]
+# For local dev you can set these in .dev.vars too
+SKIP_AUTH = "true"
+SYNC_ADMIN_KEY = "dev-secret"
+GOOGLE_CLIENT_ID = "REPLACE_ME"
